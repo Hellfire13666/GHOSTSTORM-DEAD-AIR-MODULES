@@ -1,8 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/Hellfire13666/GHOSTSTORM-AFTERSHOCK">
-  <img src="https://raw.githubusercontent.com/Hellfire13666/GHOSTSTORM-AFTERSHOCK/main/GHOSTSTORM-SOCIAL-SHARE.jpg" alt="GHOSTSTORM neon family banner with Linux Dead Air Protocol and Windows Aftershock" width="100%">
-</a>
+<img src="Screenshot%202026-12-22%20215431.png" alt="Neon Ghost Map artwork" width="100%">
 
 ### 👻 GHOSTSTORM // DEAD AIR PROTOCOL
 
