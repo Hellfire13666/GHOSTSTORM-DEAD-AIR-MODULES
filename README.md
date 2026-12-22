@@ -1,25 +1,18 @@
 <div align="center">
 
-# 👻☣️ GHOSTSTORM // DEAD AIR PROTOCOL ☣️👻
-### ⚡ THE SIX-MODULE GHOST NETWORK ⚡
+<a href="https://github.com/Hellfire13666/GHOSTSTORM-AFTERSHOCK">
+  <img src="https://raw.githubusercontent.com/Hellfire13666/GHOSTSTORM-AFTERSHOCK/main/GHOSTSTORM-SOCIAL-SHARE.jpg" alt="GHOSTSTORM neon family banner with Linux Dead Air Protocol and Windows Aftershock" width="100%">
+</a>
+
+### 👻 GHOSTSTORM // DEAD AIR PROTOCOL
+
+**💜 ORIGINAL LINUX EDITION · GLITCHBYTE LABS**
 
 **THE AIR IS DEAD. THE GHOSTS ARE LIVE.**
 
-```text
-╔════════════════════════════════════════════════════════════╗
-║  G H O S T S T O R M  //  G L I T C H B Y T E  L A B     ║
-║                                                            ║
-║   [ 01 HEXCODEX ]       [ 02 GHOST MAP ]                  ║
-║   [ 03 SEVEN BAYS ]     [ 04 PHANTOM PULSE ]              ║
-║   [ 05 WEB OF SHADOWS ] [ 06 GHOST HARVEST ]              ║
-║                                                            ║
-║    PUBLIC SIGNALS • DIGITAL HISTORY • SOURCE RECEIPTS     ║
-╚════════════════════════════════════════════════════════════╝
-```
-
 **🌈 TERMINAL INTELLIGENCE** · **🌍 GEO RECORDS** · **🕷️ RELATIONSHIP ATLAS** · **💾 SOURCE PROVENANCE**
 
-[**🌐 ENTER THE LIVE GUEST HEXCODEX**](https://hellfire13666.github.io/GHOSTSTORM-LAB/) · [**⚡ ORIGINAL GUEST REPOSITORY**](https://github.com/Hellfire13666/GHOSTSTORM-LAB) · [**🔐 GLITCHBYTE LAB VAULT**](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases)
+[**🌐 LIVE HEXCODEX GUEST LAB**](https://hellfire13666.github.io/GHOSTSTORM-LAB/) · [**💚 WINDOWS SISTER AFTERSHOCK**](https://github.com/Hellfire13666/GHOSTSTORM-AFTERSHOCK) · [**🔐 BACKUP HQ**](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases)
 
 </div>
 
